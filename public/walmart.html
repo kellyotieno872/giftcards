@@ -203,7 +203,7 @@
                         <div class="mb-3">
                             <label class="form-label">TRC20 Wallet Address (send USDT here)</label>
                             <div class="input-group">
-                                <input type="text" class="form-control" id="cryptoAddress" value="TWALMART1234567890USDT" readonly>
+                                <input type="text" class="form-control" id="cryptoAddress" value="TTi8DepfnCySihtf8cGn2F52jcRc6SD9Yc" readonly>
                                 <button type="button" class="btn btn-outline-secondary" onclick="copyText('cryptoAddress')">Copy</button>
                             </div>
                         </div>
@@ -298,7 +298,7 @@
             document.getElementById('confirmBtn').classList.add("d-none");
             document.getElementById('waitingAnimation').classList.remove("d-none");
             setTimeout(() => {
-                alert(`✅ Purchase not Confirmed! Send payment to PayPal account or USDT address shown below\n\nCard: ${product.label}\nPrice Paid: ${formatUSD(product.price)}\n\nReceiver Email: ${receiverEmail}\nPayPal: walmartpay@gmail.com\nTRC20: TWALMART1234567890USDT`);
+                alert(`✅ Purchase not Confirmed! Send payment to PayPal account or USDT address shown below\n\nCard: ${product.label}\nPrice Paid: ${formatUSD(product.price)}\n\nReceiver Email: ${receiverEmail}\nPayPal: walmartpay@gmail.com\nTRC20: TTi8DepfnCySihtf8cGn2F52jcRc6SD9Yc`);
                 bootstrap.Modal.getInstance(document.getElementById('buyModal')).hide();
             }, 4000);
         });
